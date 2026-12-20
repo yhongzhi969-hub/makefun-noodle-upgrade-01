@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// One Packet, One Genius Upgrade.
+// One Packet, One Genius Upgrade: egg, chili crisp, butter.
 // Writes the entry (one sentence, at most 180 characters) to
 // /output/entry.txt, or $MAKEFUN_OUTPUT_DIR/entry.txt when set.
 const upgrade: string =
